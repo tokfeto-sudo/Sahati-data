@@ -1,0 +1,104 @@
+{
+ "app": "صحّتي",
+ "updated": "2026-12-18",
+ "source": "https://nfsa.gov.eg/",
+ "source_name": "الهيئة القومية لسلامة الغذاء",
+ "items": [
+  {
+   "date": "2026-11-19",
+   "product": "دواجن ولحوم (بدون علامة)",
+   "origin": "سوهاج",
+   "reason": "715 كجم دواجن نافقة و300 كجم لحوم فاسدة بأختام مزورة للبيع",
+   "status": "ضبط",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5639"
+  },
+  {
+   "date": "2026-11-19",
+   "product": "مواد خام ومنتجات غذائية (بدون علامة)",
+   "origin": "الدقهلية",
+   "reason": "نحو 18 طن مواد ومنتجات غير مطابقة",
+   "status": "ضبط",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5638"
+  },
+  {
+   "date": "2026-10-29",
+   "product": "دواجن في مطعم",
+   "origin": "بهتيم، القليوبية",
+   "reason": "عدم استيفاء اشتراطات سلامة الغذاء",
+   "status": "إجراء قانوني",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5629"
+  },
+  {
+   "date": "2026-10-27",
+   "product": "عصير مانجو (بدون اسم علامة)",
+   "origin": "منية القمح، الشرقية",
+   "reason": "جزء من سرنجة طبية داخل عبوة مغلقة",
+   "status": "سحب",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5628"
+  },
+  {
+   "date": "2026-10-22",
+   "product": "مكملات غذائية (بدون منتج محدد)",
+   "origin": "مصر",
+   "reason": "إعلانات مضللة وأرقام تسجيل غير قابلة للتحقق",
+   "status": "تحذير",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5626"
+  },
+  {
+   "date": "2026-08-26",
+   "product": "بيض",
+   "origin": "Midwest Poultry Services، تكساس، أمريكا",
+   "reason": "سحب في أمريكا بسبب سلمونيلا، والهيئة أكدت إنه مش معناه خطر في مصر",
+   "status": "بيان",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5619"
+  },
+  {
+   "date": "2026-06-14",
+   "product": "ثاني أكسيد التيتانيوم E171 في العصائر",
+   "origin": "مصر",
+   "reason": "غير مسموح في العصائر الطبيعية بقرار 4 لسنة 2020",
+   "status": "بيان",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5609"
+  },
+  {
+   "date": "2026-06-11",
+   "product": "دهون وشحوم حيوانية ودواجن",
+   "origin": "الشرقية",
+   "reason": "إعادة صهر وتدوير في مزرعة غير مرخصة بدون تتبع",
+   "status": "ضبط",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5606"
+  },
+  {
+   "date": "2026-05-17",
+   "product": "تحذير عام",
+   "origin": "مصر",
+   "reason": "معلومات غذائية مضللة على الإنترنت",
+   "status": "تحذير",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5588"
+  },
+  {
+   "date": "2026-01-07",
+   "product": "حليب أطفال نستله NAN Comfort 1 و NAN OptiPro 1",
+   "origin": "نستله مصر",
+   "reason": "آثار سيريوليد في مكوّن زيت ARA",
+   "status": "سحب",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5548"
+  },
+  {
+   "date": "2026-01-06",
+   "product": "حليب أطفال SMA",
+   "origin": "غير مسجل في مصر",
+   "reason": "غير مسجل وغير مرخص وغير موجود في السوق المصري",
+   "status": "بيان",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5547"
+  },
+  {
+   "date": "2024-07-20",
+   "product": "مياه معبأة Supure (سوبيور)",
+   "origin": "غير معروف",
+   "reason": "بدون بيانات تعبئة أو تسجيل أو ترخيص، مصدر مجهول",
+   "status": "تحذير",
+   "url": "https://nfsa.gov.eg/ar-eg/LatestNews/Details/5367"
+  }
+ ]
+}
